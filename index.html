@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PowerZone Fitness Club</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f2f2f2;
+      color: #333;
+    }
+    header {
+      background: url('https://source.unsplash.com/1600x400/?gym,fitness') no-repeat center center/cover;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    header h1 {
+      font-size: 3em;
+      margin: 0;
+    }
+    nav {
+      background: #111;
+      text-align: center;
+      padding: 15px;
+    }
+    nav a {
+      color: white;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 40px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      color: #111;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    /* Class Schedule */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    th, td {
+      padding: 15px;
+      border: 1px solid #ddd;
+      text-align: center;
+    }
+    th {
+      background: #111;
+      color: white;
+    }
+    /* Trainer Profiles */
+    .trainers {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .trainer-card {
+      background: white;
+      width: 250px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 20px;
+    }
+    .trainer-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    /* Membership Plans */
+    .plans {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .plan {
+      background: white;
+      flex: 1;
+      min-width: 250px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .plan h3 {
+      margin-top: 0;
+      color: #e53935;
+    }
+    .plan p {
+      font-size: 1.2em;
+      font-weight: bold;
+    }
+    .plan button {
+      background: #e53935;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    /* Blog */
+    .blog {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    .blog-post {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .blog-post h3 {
+      margin-top: 0;
+      color: #111;
+    }
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>PowerZone Fitness Club</h1>
+    <p>Train Hard • Stay Strong • Live Healthy</p>
+  </header>
+
+  <nav>
+    <a href="#schedule">Class Schedule</a>
+    <a href="#trainers">Trainers</a>
+    <a href="#plans">Membership</a>
+    <a href="#blog">Fitness Blog</a>
+  </nav>
+
+  <section id="schedule">
+    <h2>Class Schedule</h2>
+    <table>
+      <tr>
+        <th>Day</th>
+        <th>Morning</th>
+        <th>Afternoon</th>
+        <th>Evening</th>
+      </tr>
+      <tr>
+        <td>Monday</td>
+        <td>Yoga</td>
+        <td>CrossFit</td>
+        <td>Zumba</td>
+      </tr>
+      <tr>
+        <td>Wednesday</td>
+        <td>Pilates</td>
+        <td>Strength Training</td>
+        <td>Boxing</td>
+      </tr>
+      <tr>
+        <td>Friday</td>
+        <td>Cardio Blast</td>
+        <td>HIIT</td>
+        <td>Dance Fitness</td>
+      </tr>
+    </table>
+  </section>
+
+  <section id="trainers">
+    <h2>Meet Our Trainers</h2>
+    <div class="trainers">
+      <div class="trainer-card">
+        <img src="https://source.unsplash.com/250x200/?trainer,fitness" alt="Trainer">
+        <h3>ankit lal</h3>
+        <p>Certified Personal Trainer & Nutrition Coach</p>
+      </div>
+      <div class="trainer-card">
+        <img src="https://source.unsplash.com/250x200/?gym,coach" alt="Trainer">
+        <h3>prakhar </h3>
+        <p>Yoga & Pilates Specialist</p>
+      </div>
+      <div class="trainer-card">
+        <img src="https://source.unsplash.com/250x200/?boxing,trainer" alt="Trainer">
+        <h3>aniket  S</h3>
+        <p>Boxing & Strength Training Expert</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="plans">
+    <h2>Membership Plans</h2>
+    <div class="plans">
+      <div class="plan">
+        <h3>Basic</h3>
+        <p>$30/month</p>
+        <button>Join Now</button>
+      </div>
+      <div class="plan">
+        <h3>Standard</h3>
+        <p>$50/month</p>
+        <button>Join Now</button>
+      </div>
+      <div class="plan">
+        <h3>Premium</h3>
+        <p>$80/month</p>
+        <button>Join Now</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="blog">
+    <h2>Fitness Blog</h2>
+    <div class="blog">
+      <div class="blog-post">
+        <h3>5 Tips for Effective Weight Loss</h3>
+        <p>Discover how small lifestyle changes can help you shed pounds sustainably.</p>
+      </div>
+      <div class="blog-post">
+        <h3>Best Foods for Muscle Recovery</h3>
+        <p>Learn which foods speed up recovery and boost your training results.</p>
+      </div>
+      <div class="blog-post">
+        <h3>Morning vs Evening Workouts</h3>
+        <p>Find out which time of day is best for your fitness goals.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 PowerZone Fitness Club | Stay Fit, Stay Strong</p>
+  </footer>
+
+</body>
+</html>
